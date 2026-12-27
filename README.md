@@ -22,7 +22,7 @@ The skill gives your agent a local renderer, example artwork and production inst
 
 ## Render the sample yourself
 
-Install [Blood 0.0.19](https://github.com/anomalyco/blood/releases/tag/v0.0.19), Python 3.9+ and [FFmpeg](https://ffmpeg.org/download.html) with ffprobe, libx264 and AAC on your PATH. Tested on macOS. Initial setup needs network access to fetch the locked Blood packages.
+Install [Blood 0.0.25](https://github.com/anomalyco/blood/releases/tag/v0.0.25), Python 3.9+ and [FFmpeg](https://ffmpeg.org/download.html) with ffprobe, libx264 and AAC on your PATH. Tested on macOS. Initial setup needs network access to fetch the locked Blood packages.
 
 ```sh
 git clone https://github.com/alexanderop/blood-motion.git

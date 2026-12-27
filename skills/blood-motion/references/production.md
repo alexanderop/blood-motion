@@ -2,7 +2,7 @@
 
 ## Tools
 
-Use Python 3.9 or newer, [Blood](https://blood-lang.org) (tested with 0.0.19), and FFmpeg with libx264, AAC and ffprobe on PATH. First build fetches the dependencies pinned in `package.lock`. Check the installed compiler with `blood --version`, `blood guide` and `blood show <symbol>`. Keep the lockfile with the project. Python prepares timing, Blood renders SVG frames and synthesizes and mixes sound, FFmpeg encodes the deliverable.
+Use Python 3.9 or newer, [Blood](https://blood-lang.org) (tested with 0.0.25), and FFmpeg with libx264, AAC and ffprobe on PATH. First build fetches the dependencies pinned in `package.lock`. Check the installed compiler with `blood --version`, `blood guide` and `blood show <symbol>`. Keep the lockfile with the project. Python prepares timing, Blood renders SVG frames and synthesizes and mixes sound, FFmpeg encodes the deliverable.
 
 ## Storyboard
 
